@@ -1,0 +1,1 @@
+"""Donanım gerektirmeyen otomatik testler."""

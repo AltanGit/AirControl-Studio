@@ -1,0 +1,23 @@
+{
+  "cam_index": 0,
+  "resolution": "1280x720",
+  "hand": "Both",
+  "preferred_hand": "Right",
+  "skeleton": true,
+  "minimize_to_tray": true,
+  "margin": 0.16,
+  "min_cutoff": 1.4,
+  "beta": 7.0,
+  "deadzone": 4,
+  "pinch": 0.25,
+  "drag_delay": 0.35,
+  "double_delay": 0.45,
+  "scroll_speed": 12,
+  "media_cooldown": 1.2,
+  "debounce": 3,
+  "mouse": true,
+  "volume": true,
+  "scroll": true,
+  "media": true,
+  "fist_lock": true
+}
