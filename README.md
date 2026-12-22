@@ -1,5 +1,7 @@
 # AirControl Studio
 
+**NOT: Pojeyi kütüphane kurulumları için Baslat.bat uzantılı dosya ile çalıştırmanız gerekmektedir.**
+
 **Altan Duran · Sistem Analizi dersi · Final projesi**
 
 Web kamerası ve el hareketleriyle fare, kaydırma, ses ve medya denetimi. Arayüz Türkçedir. İlk açılışta kamera kapalıdır. Kamera görüntüleri yerel bellekte işlenir. Uygulama görüntü kaydetmez ve sunucuya göndermez.
